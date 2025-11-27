@@ -6,7 +6,6 @@ A small project to clean, merge, and model gesture sensor data (gestures: `gun`,
 
 **Prerequisites**
 - Windows 10/11 (PowerShell) or any OS with Python 3.11+ installed.
-- Git installed and configured (https://git-scm.com/).
 - USB drivers for the ESP32 (if using realtime sampling).
 - A Python virtual environment is recommended (this project uses `.venv`).
 
@@ -155,6 +154,7 @@ You can create a file named `.gitignore` containing the above before running `gi
 **8) Troubleshooting**
 - Missing Python modules: ensure the venv is activated and run `pip install -r requirements.txt`.
 - `run.bat` errors: open PowerShell, run `.
+
 
 
 
